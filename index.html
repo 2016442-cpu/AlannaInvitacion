@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Alanna's Squishy Party</title>
+<meta property="og:title" content="¡Tienes una invitación especial!">
+<meta property="og:description" content="Alanna cumple 8 años, 17 de enero de 2027">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Fraunces:opsz,wght@9..144,900&family=Parisienne&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<noscript><style>#portada{display:none}</style></noscript>
+</head>
+<body>
+
+<!-- 1. SOBRE -->
+<div id="portada" class="rayas">
+  <p class="titular">¡Tienes una invitación especial!</p>
+  <div class="escena">
+    <button id="sobre" class="sobre" aria-label="Abrir la invitación">
+    <span class="fondo"></span>
+    <span class="carta"><i>Alanna</i><b>¡Mis 8 años!</b><i>Squishy Party</i></span>
+    <span class="bolsillo"></span>
+    <span class="solapa"></span>
+    <span class="sello">A</span>
+  </button>
+    <img class="sq e1" src="assets/images/strawberry.webp" alt=""><img class="sq e2" src="assets/images/butter.webp" alt=""><img class="sq e3" src="assets/images/donut.webp" alt=""><img class="sq e4" src="assets/images/cheese.webp" alt=""><img class="sq e5" src="assets/images/orange.webp" alt=""><img class="sq e6" src="assets/images/bread.webp" alt="">
+  </div>
+  <p class="tocar">¡Ábreme! Toca el sobre ♡</p>
+</div>
+
+<main id="invitacion">
+  <!-- 2. PORTADA EDITORIAL -->
+  <header class="hero">
+    <img class="sq h1a" src="assets/images/butter.webp" alt=""><img class="sq h2a" src="assets/images/cheese.webp" alt="">
+    <div class="titulo">
+      <p class="manus">¡Estás invitado a mi fiesta de Squishies!</p>
+      <h1>Alanna</h1>
+      <p class="ocho">¡Cumplo <em>8</em> años!</p>
+    </div>
+    <div class="collage">
+      <span class="recorte"></span>
+      <figure class="polaroid">
+        <img src="assets/images/alanna.jpg" alt="Alanna" width="960" height="1280">
+        <figcaption class="manus">la cumpleañera ♡</figcaption>
+      </figure>
+      <img class="sq f1" src="assets/images/strawberry.webp" alt="Squishy de fresa"><img class="sq f3" src="assets/images/butter.webp" alt="Squishy de mantequilla"><img class="sq f4" src="assets/images/donut.webp" alt="Squishy de dona">
+    </div>
+    <div class="invita">
+      <p class="texto">¡Prepárate para un día lleno de diversión, dulzura y muchos squishies!</p>
+    </div>
+  </header>
+
+  <!-- 3. CUENTA REGRESIVA -->
+  <section class="cuenta">
+    <img class="sq c1" src="assets/images/cheese.webp" alt=""><img class="sq c2" src="assets/images/strawberry.webp" alt="">
+    <h2>¡La fiesta está cada vez más cerca!</h2>
+    <p id="subcuenta">¡La cuenta regresiva para celebrar mis 8 añitos ya comenzó!</p>
+    <div id="contador" role="timer">
+      <div><b id="dias">00</b>Días</div><div><b id="horas">00</b>Horas</div>
+      <div><b id="minutos">00</b>Minutos</div><div><b id="segundos">00</b>Segundos</div>
+    </div>
+    <p id="granDia" class="titular" hidden></p>
+  </section>
+
+  <!-- 4. DETALLES -->
+  <section class="detalles">
+    <h2 class="manus">Guarda la fecha</h2>
+    <img class="sq d1" src="assets/images/orange.webp" alt=""><img class="sq d2" src="assets/images/donut.webp" alt="">
+    <div class="calendario"><h3>Fecha</h3><b>17</b><p>Domingo 17 de enero de 2027</p></div>
+    <div class="etiqueta"><h3>Hora</h3><b>12:30</b><p>p. m.</p></div>
+    <div class="nota"><h3>Lugar</h3><b>Salón Santa Cecilia</b><p>La Guaria</p>
+      <a id="mapa" class="boton claro" target="_blank" rel="noopener" href="https://ul.waze.com/ul?place=ChIJG0kR_0DjoI8RW5RY9tFH3lE&amp;ll=9.88182070%2C-84.07531850&amp;navigate=yes&amp;utm_campaign=live_map&amp;utm_source=waze_website&amp;utm_medium=lm_share_location">¿Cómo llegar?</a></div>
+  </section>
+
+  <!-- 5. CIERRE -->
+  <footer class="cierre rayas">
+    <div class="papel">
+      <img class="sq z1" src="assets/images/bread.webp" alt=""><img class="sq z2" src="assets/images/butter.webp" alt="">
+      <h2>¡Prepárate para un día lleno de diversión, dulzura y muchos squishies!</h2>
+      <p>Espero verte para celebrar mis 8 añitos. 💗</p>
+      <a class="boton whatsapp">¡Confirmar mi asistencia!</a>
+      <p class="manus firma">Con cariño, Alanna ♡</p>
+    </div>
+  </footer>
+</main>
+<audio id="musica" src="assets/music/background-music.mp3" loop preload="auto"></audio>
+<button id="btnMusica" class="musica" type="button" aria-label="Reproducir música" aria-pressed="false">♫</button>
+<script src="script.js"></script>
+</body>
+</html>
